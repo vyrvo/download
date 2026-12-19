@@ -1,7 +1,7 @@
-# Muat turun Vyrvo
+# Vyrvo downloads
 
-Fail pemasangan rasmi produk Vyrvo. Lihat bahagian **Releases**.
+Official installers for Vyrvo products. See **Releases**.
 
-| Produk | Muat turun |
+| Product | Download |
 |---|---|
-| Vyrvo Lab (kawalan makmal komputer) | [VyrvoLab.zip](https://github.com/vyrvo/download/releases/download/lab/VyrvoLab.zip) • [vyrvo.my/lab](https://vyrvo.my/lab) |
+| Vyrvo Lab (computer lab control) | [vyrvo.my/lab/download.html](https://vyrvo.my/lab/download.html) |
